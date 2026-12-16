@@ -1,3 +1,3 @@
 # Adidas-sale-analysis
 
-This repo contains a sales analysis project done with Excel
+This repo contains adidas sales analysis project done with Excel
